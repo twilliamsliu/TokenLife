@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+*.swp
+
+# Build artifacts
+macOS/TokenLife.app/
+macOS/TokenLife.zip
+macOS/*.xcodeproj/
+
+# IDE
+.vscode/
+.idea/
+
+# Node (if added later)
+node_modules/
