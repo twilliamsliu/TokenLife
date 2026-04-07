@@ -1,14 +1,13 @@
 # TokenLife
 
-macOS 選單列 App，一眼掌握 AI 服務用量。目前支援 **Claude.ai** 與 **OpenAI**。
+macOS 選單列 App，一眼掌握 Claude.ai 用量。
 
 ## 功能
 
 - 原生 SwiftUI 選單列小工具
 - 顯示 Claude Session Key 用量
-- 顯示 OpenAI 月度費用、Token 用量、請求次數
 - 依用量等級顯示彩色狀態圖示
-- 內建設定頁面管理 API Key
+- 內建設定頁面管理 Session Key
 
 ## 安裝與編譯
 
@@ -33,7 +32,6 @@ TokenLife/
     │   ├── App.swift              # App 進入點
     │   ├── AppState.swift         # 應用狀態管理
     │   ├── ClaudeService.swift    # Claude 用量取得
-    │   ├── OpenAIService.swift    # OpenAI API 用量取得
     │   ├── DataModels.swift       # 資料模型
     │   ├── MenuBarContentView.swift # 選單列 UI
     │   ├── SettingsStore.swift    # 設定儲存
@@ -48,7 +46,6 @@ TokenLife/
 | 服務 | 方式 | 資料 |
 |------|------|------|
 | Claude.ai | Session Key | 用量百分比 |
-| OpenAI | Admin API | 月度費用（USD）、Token 用量、請求次數 |
 
 ## 授權
 
